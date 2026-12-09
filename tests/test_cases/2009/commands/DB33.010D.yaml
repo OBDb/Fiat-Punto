@@ -1,0 +1,19 @@
+command_id: DB33.010D
+test_cases:
+- expected_values:
+    VSS: 0
+  response: 18DAF11003410D00
+- expected_values:
+    VSS: 0
+  response: 18DAF11003410D0000000000
+- expected_values:
+    VSS: 44
+  response: 18DAF11003410D2C00000000
+- expected_values:
+    VSS: 89
+  response: 18DAF11003410D59
+- expected_values:
+    VSS: 0
+  response: |-
+    OK
+    18DAF11003410D0000000000
