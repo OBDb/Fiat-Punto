@@ -1,0 +1,14 @@
+command_id: DB33.0105
+test_cases:
+- expected_values:
+    ECT: 9
+  response: 18DAF11003410531
+- expected_values:
+    ECT: 21
+  response: 18DAF1100341053D00000000
+- expected_values:
+    ECT: 84
+  response: 18DAF1100341057C00000000
+- expected_values:
+    ECT: 88
+  response: 18DAF11003410580
